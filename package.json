@@ -1,0 +1,13 @@
+{
+  "name": "bioladen-haendler-extractor",
+  "version": "3.8.0",
+  "description": "50km enforced (verified), all categories ON, robust parsing (Name/Ort/Stra\u00dfe), safe merge, DETAILS-first, single navigation.",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.5",
+    "playwright": "^1.47.2"
+  }
+}
